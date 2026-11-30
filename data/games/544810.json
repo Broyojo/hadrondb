@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schema/game.schema.json",
+  "appId": 544810,
+  "name": "KARDS - The WW2 Card Game",
+  "graphicsApis": [
+    "unknown"
+  ],
+  "arch": "64-bit",
+  "reports": [
+    {
+      "id": "issue-12",
+      "rating": "perfect",
+      "date": "2026-11-30",
+      "hadronVersion": "0.4.1",
+      "reporter": "Udoneater3",
+      "system": {
+        "model": "MacBook Pro (2025)",
+        "chip": "M4 Pro",
+        "ramGB": 24,
+        "macos": "27.3"
+      },
+      "gameSettings": "The most",
+      "performance": "60-90",
+      "notes": "The game works fine just like it is normaly",
+      "links": [
+        {
+          "type": "issue",
+          "url": "https://github.com/Broyojo/hadrondb/issues/12",
+          "title": "Report #12"
+        }
+      ]
+    }
+  ]
+}
