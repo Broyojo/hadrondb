@@ -16,6 +16,31 @@
       "reporter": "community",
       "notes": "Relayed from Hadron's Discord. Doesn't start: its fixed-base executable collides with where the main thread's stack is placed.",
       "followUp": "A fix is planned for Hadron 0.4.0."
+    },
+    {
+      "id": "issue-11",
+      "rating": "unplayable",
+      "date": "2026-11-28",
+      "hadronVersion": "0.4.1",
+      "reporter": "Udoneater3",
+      "system": {
+        "model": "Macbook Pro (2025)",
+        "chip": "M4 Pro",
+        "ramGB": 24,
+        "macos": "27.3"
+      },
+      "performance": "2-4 FPS",
+      "issues": [
+        "Crashes after 5% on the comping shders screen"
+      ],
+      "notes": "The game will load but after the compiling shaders screen gets 5% it crashes",
+      "links": [
+        {
+          "type": "issue",
+          "url": "https://github.com/Broyojo/hadrondb/issues/11",
+          "title": "Report #11"
+        }
+      ]
     }
   ]
 }
