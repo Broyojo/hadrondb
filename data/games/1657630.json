@@ -1,0 +1,36 @@
+{
+  "$schema": "../../schema/game.schema.json",
+  "appId": 1657630,
+  "name": "Slime Rancher 2",
+  "graphicsApis": [
+    "D3D11"
+  ],
+  "arch": "64-bit",
+  "reports": [
+    {
+      "id": "issue-15",
+      "rating": "well",
+      "date": "2026-11-30",
+      "hadronVersion": "0.4.1",
+      "reporter": "DevSeldron",
+      "system": {
+        "model": "MacBook Air M2, 2022",
+        "chip": "M2",
+        "ramGB": 16,
+        "macos": "27.0"
+      },
+      "graphicsApi": "D3D11",
+      "retinaMode": "on",
+      "gameSettings": "Low, 1920x1200",
+      "performance": "25-30, Playable enough",
+      "notes": "Played for a few minutes, the only problem is frame rate and performance, most likely because I am on an M2 Air. Other than that, the game as far as I know plays well enough.",
+      "links": [
+        {
+          "type": "issue",
+          "url": "https://github.com/Broyojo/hadrondb/issues/15",
+          "title": "Report #15"
+        }
+      ]
+    }
+  ]
+}
