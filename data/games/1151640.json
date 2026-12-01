@@ -1,0 +1,39 @@
+{
+  "$schema": "../../schema/game.schema.json",
+  "appId": 1151640,
+  "name": "Horizon Zero Dawn Complete Edition",
+  "graphicsApis": [
+    "D3D12"
+  ],
+  "arch": "64-bit",
+  "engine": "Decima",
+  "reports": [
+    {
+      "id": "2026-11-13-thelinuxexperiment",
+      "rating": "broken",
+      "date": "2026-11-13",
+      "hadronVersion": "0.3.2",
+      "reporter": "TheLinuxExperiment",
+      "system": {
+        "model": "MacBook Pro 16-inch (2021)",
+        "chip": "M1 Pro"
+      },
+      "graphicsApi": "D3D12",
+      "gameSettings": "1920×1080, Favor Performance preset",
+      "issues": [
+        "Changing graphics settings crashes the game",
+        "Loading never finishes",
+        "A white strip across the top of the window"
+      ],
+      "notes": "From The Linux Experiment's video. The menu works.",
+      "followUp": "Tested on Hadron 0.3.2. A retest on 0.4.1 or later is wanted.",
+      "links": [
+        {
+          "type": "other",
+          "url": "https://www.youtube.com/watch?v=JVJjV3dSFgc&t=1020s",
+          "title": "The Linux Experiment: Is Apple going to take over Linux's gaming spotlight?"
+        }
+      ]
+    }
+  ]
+}
