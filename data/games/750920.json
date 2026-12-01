@@ -1,0 +1,41 @@
+{
+  "$schema": "../../schema/game.schema.json",
+  "appId": 750920,
+  "name": "Shadow of the Tomb Raider: Definitive Edition",
+  "graphicsApis": [
+    "D3D11",
+    "D3D12"
+  ],
+  "arch": "64-bit",
+  "engine": "Foundation",
+  "hasMacVersion": true,
+  "reports": [
+    {
+      "id": "2026-11-13-thelinuxexperiment",
+      "rating": "well",
+      "date": "2026-11-13",
+      "hadronVersion": "0.3.2",
+      "reporter": "TheLinuxExperiment",
+      "system": {
+        "model": "MacBook Pro 16-inch (2021)",
+        "chip": "M1 Pro"
+      },
+      "graphicsApi": "D3D11",
+      "gameSettings": "1920×1200, low preset, Direct3D 12 off",
+      "performance": "Close to 60 fps (51–56 shown), a few stutters as scenes load",
+      "issues": [
+        "The launcher is very small, not scaled for Retina",
+        "The launcher reports errors about the GPU and display adapters, but the game starts"
+      ],
+      "notes": "From The Linux Experiment's video, where it was one of the best-running games tried.",
+      "followUp": "Tested on Hadron 0.3.2. A retest on 0.4.1 or later is wanted.",
+      "links": [
+        {
+          "type": "other",
+          "url": "https://www.youtube.com/watch?v=JVJjV3dSFgc&t=805s",
+          "title": "The Linux Experiment: Is Apple going to take over Linux's gaming spotlight?"
+        }
+      ]
+    }
+  ]
+}

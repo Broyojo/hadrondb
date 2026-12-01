@@ -1,0 +1,39 @@
+{
+  "$schema": "../../schema/game.schema.json",
+  "appId": 238010,
+  "name": "Deus Ex: Human Revolution - Director's Cut",
+  "graphicsApis": [
+    "D3D9",
+    "D3D11"
+  ],
+  "arch": "32-bit",
+  "hasMacVersion": true,
+  "reports": [
+    {
+      "id": "2026-11-13-thelinuxexperiment",
+      "rating": "issues",
+      "date": "2026-11-13",
+      "hadronVersion": "0.3.2",
+      "reporter": "TheLinuxExperiment",
+      "system": {
+        "model": "MacBook Pro 16-inch (2021)",
+        "chip": "M1 Pro"
+      },
+      "gameSettings": "Tried in Direct3D 11 and 10",
+      "performance": "Close to 30 fps with major stutters; the menu lags",
+      "issues": [
+        "The launcher is very small, not scaled for Retina",
+        "Mouse hiccups, and moments where the game runs in slow motion"
+      ],
+      "notes": "From The Linux Experiment's video. The game's Mac version is 32-bit and doesn't start on current macOS.",
+      "followUp": "Tested on Hadron 0.3.2. A retest on 0.4.1 or later is wanted.",
+      "links": [
+        {
+          "type": "other",
+          "url": "https://www.youtube.com/watch?v=JVJjV3dSFgc&t=720s",
+          "title": "The Linux Experiment: Is Apple going to take over Linux's gaming spotlight?"
+        }
+      ]
+    }
+  ]
+}
