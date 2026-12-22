@@ -1,0 +1,36 @@
+{
+  "$schema": "../../schema/game.schema.json",
+  "appId": 374320,
+  "name": "DARK SOULS III",
+  "graphicsApis": [
+    "D3D11"
+  ],
+  "arch": "64-bit",
+  "engine": "FromSoftware's own",
+  "reports": [
+    {
+      "id": "issue-19",
+      "rating": "broken",
+      "date": "2026-12-02",
+      "hadronVersion": "0.4.1",
+      "reporter": "komtvr",
+      "system": {
+        "chip": "M4",
+        "ramGB": 16,
+        "macos": "27.2.1"
+      },
+      "graphicsApi": "D3D11",
+      "issues": [
+        "Doesn't run"
+      ],
+      "notes": "Steam error: Failed to start process for this game: OS Error 260",
+      "links": [
+        {
+          "type": "issue",
+          "url": "https://github.com/Broyojo/hadrondb/issues/19",
+          "title": "Report #19"
+        }
+      ]
+    }
+  ]
+}

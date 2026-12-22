@@ -9,6 +9,31 @@
   "engine": "Source",
   "reports": [
     {
+      "id": "2026-11-20-leok2066",
+      "rating": "issues",
+      "date": "2026-11-20",
+      "hadronVersion": "0.3.3",
+      "reporter": "LeoK2066",
+      "system": {
+        "model": "Mac mini (2023)",
+        "chip": "M2 Pro",
+        "ramGB": 16,
+        "macos": "27.0.1"
+      },
+      "launchOptions": "Hadron forced in the game's Compatibility settings (the game has an old Mac version)",
+      "issues": [
+        "Creating an online lobby with friends fails: \"Connection Blocked: Please remove plug-ins before attempting to connect to a VAC secured server.\""
+      ],
+      "notes": "Starts from Steam and solo play works once Hadron is forced as the compatibility tool.",
+      "links": [
+        {
+          "type": "issue",
+          "url": "https://github.com/Broyojo/hadron/issues/170",
+          "title": "L4D2 will not launch from Steam"
+        }
+      ]
+    },
+    {
       "id": "2026-11-13-leok2066",
       "rating": "broken",
       "date": "2026-11-13",

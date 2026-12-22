@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schema/game.schema.json",
+  "appId": 874460,
+  "name": "Achtung! Cthulhu Tactics",
+  "graphicsApis": [
+    "D3D11"
+  ],
+  "arch": "64-bit",
+  "engine": "Unity",
+  "reports": [
+    {
+      "id": "issue-21",
+      "rating": "well",
+      "date": "2026-12-10",
+      "hadronVersion": "0.4.1",
+      "reporter": "HappyBird44",
+      "system": {
+        "model": "MacBook Air",
+        "chip": "M1",
+        "ramGB": 16,
+        "macos": "27.2.1"
+      },
+      "notes": "Seemed to play OK. I haven't played it on Pc, or before.",
+      "links": [
+        {
+          "type": "issue",
+          "url": "https://github.com/Broyojo/hadrondb/issues/21",
+          "title": "Report #21"
+        }
+      ]
+    }
+  ]
+}

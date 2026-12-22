@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schema/program.schema.json",
+  "slug": "warcraft-ii-remastered",
+  "name": "Warcraft II: Remastered",
+  "graphicsApis": [
+    "unknown"
+  ],
+  "arch": "32-bit",
+  "reports": [
+    {
+      "id": "2026-12-03-lacike007",
+      "rating": "broken",
+      "date": "2026-12-03",
+      "hadronVersion": "0.4.1",
+      "reporter": "Lacike007",
+      "system": {
+        "model": "MacBook Air",
+        "chip": "M4",
+        "ramGB": 24,
+        "macos": "27.2.1"
+      },
+      "launchOptions": "Started from Battle.net",
+      "notes": "Version 1.0.2.2818R. The game exits within seconds every time: ClientSdk.dll fails to initialize with an execute fault in its own code. It maps a copy of itself from a data section and runs from it, and FEX is not told that the new view is executable. A local Wine change made the game start, but it isn't in a release.",
+      "followUp": "Tracked in Hadron issue #232.",
+      "links": [
+        {
+          "type": "issue",
+          "url": "https://github.com/Broyojo/hadron/issues/232",
+          "title": "Battle.net launcher and Warcraft II: Remastered"
+        }
+      ]
+    }
+  ]
+}

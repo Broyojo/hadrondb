@@ -1,0 +1,39 @@
+{
+  "$schema": "../../schema/game.schema.json",
+  "appId": 990080,
+  "name": "Hogwarts Legacy",
+  "graphicsApis": [
+    "D3D12"
+  ],
+  "arch": "64-bit",
+  "engine": "Unreal Engine 4",
+  "reports": [
+    {
+      "id": "2026-12-11-matteofuligni",
+      "rating": "broken",
+      "date": "2026-12-11",
+      "hadronVersion": "0.4.1",
+      "reporter": "matteofuligni",
+      "system": {
+        "model": "Mac16,7",
+        "chip": "M4 Pro",
+        "macos": "27.3"
+      },
+      "graphicsApi": "D3D12",
+      "launchOptions": "-dx12; the Windows Steam client in an arm64 prefix, started by a separate launcher with Hadron's runtime, HADRON_DISABLE_LSTEAMCLIENT=1",
+      "issues": [
+        "Game build 26175237: hangs right after SteamAPI_Init, with no window (2 of 2 launches).",
+        "Game build 26707981: loads Direct3D 12, then exits with an EXCEPTION_PRIV_INSTRUCTION about 33 s after start (1 launch)."
+      ],
+      "notes": "Not run through Mac Steam and Hadron.app. The game's executable now loads at its fixed base on every launch (an earlier c0000018 failure is gone). No menu was reached.",
+      "followUp": "Tracked in Hadron issue #95.",
+      "links": [
+        {
+          "type": "issue",
+          "url": "https://github.com/Broyojo/hadron/issues/95",
+          "title": "Hogwarts Legacy doesn't reach its menu"
+        }
+      ]
+    }
+  ]
+}

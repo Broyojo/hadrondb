@@ -1,0 +1,44 @@
+{
+  "$schema": "../../schema/game.schema.json",
+  "appId": 3195790,
+  "name": "White Knuckle",
+  "graphicsApis": [
+    "D3D12",
+    "D3D11"
+  ],
+  "arch": "64-bit",
+  "engine": "Unity 6 (Mono)",
+  "reports": [
+    {
+      "id": "2026-12-13-liamthecreat0r",
+      "rating": "issues",
+      "date": "2026-12-13",
+      "hadronVersion": "0.4.1",
+      "reporter": "LiamTheCreat0r",
+      "system": {
+        "model": "Mac16,12",
+        "chip": "M4",
+        "ramGB": 16,
+        "macos": "27.2.1"
+      },
+      "graphicsApi": "D3D11",
+      "launchOptions": "MTL_HUD_ENABLED=1 HADRON_VSYNC=off",
+      "gameSettings": "1920x1080, fullscreen",
+      "performance": "About 30-40 fps with Hadron's defaults (Metal HUD, same spot in one level). About 80 fps with HADRON_HARDWARE_TSO=1 FEX_DISKCACHE=0.",
+      "issues": [
+        "Frame rate is limited by Unity's main thread running translated x86 code.",
+        "HADRON_HARDWARE_TSO=1 alone was slower (about 30 fps): FEX's disk cache keeps code built for software and hardware TSO in the same file.",
+        "Memory footprint about 7.5 GB on a 16 GB Mac; memory pressure at warn and swap growing during play."
+      ],
+      "notes": "Unity rejects Direct3D 12 (it wants feature level 12.1, vkd3d-proton reports 12.0) and runs on Direct3D 11 through DXMT. Hardware TSO was played for a few minutes with no visual glitches seen.",
+      "followUp": "The disk cache mixing the two TSO modes is tracked in Hadron issue #270.",
+      "links": [
+        {
+          "type": "issue",
+          "url": "https://github.com/Broyojo/hadron/issues/270",
+          "title": "White Knuckle: 30 fps with software TSO, 80 with hardware TSO"
+        }
+      ]
+    }
+  ]
+}

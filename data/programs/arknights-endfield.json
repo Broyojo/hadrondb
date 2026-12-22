@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schema/program.schema.json",
+  "slug": "arknights-endfield",
+  "name": "Arknights: Endfield",
+  "graphicsApis": [
+    "D3D11"
+  ],
+  "arch": "64-bit",
+  "engine": "Unity (IL2CPP)",
+  "antiCheat": "ACE",
+  "reports": [
+    {
+      "id": "2026-10-29-minku0513",
+      "rating": "unplayable",
+      "date": "2026-10-29",
+      "hadronVersion": "0.3.2",
+      "reporter": "minku0513",
+      "system": {
+        "chip": "M4 Pro",
+        "ramGB": 24,
+        "macos": "27.2"
+      },
+      "launchOptions": "Started from the GRYPHLINK launcher 1.6.0, -force-d3d11, in its own prefix",
+      "issues": [
+        "The anti-cheat reads the game's own memory, which grows the footprint about 1.5 GB every 10 s until the watchdog stops the game (about 100 s).",
+        "Exits right after \"Click to start\" on the title screen (a fault while dispatching an exception).",
+        "Constant stutter: every event and semaphore operation is a wineserver round trip."
+      ],
+      "notes": "On the stock 0.3.2 runtime the game doesn't get past the title screen. With local changes for each blocker (not in a release) it logged in and played: median 59 fps, with hitches of several seconds on each area change.",
+      "followUp": "The causes are filed as Hadron issues #148, #149, #151 and #152.",
+      "links": [
+        {
+          "type": "issue",
+          "url": "https://github.com/Broyojo/hadron/issues/153",
+          "title": "Arknights: Endfield on 0.3.2"
+        },
+        {
+          "type": "issue",
+          "url": "https://github.com/Broyojo/hadron/issues/148"
+        },
+        {
+          "type": "issue",
+          "url": "https://github.com/Broyojo/hadron/issues/149"
+        },
+        {
+          "type": "issue",
+          "url": "https://github.com/Broyojo/hadron/issues/151"
+        },
+        {
+          "type": "issue",
+          "url": "https://github.com/Broyojo/hadron/issues/152"
+        }
+      ]
+    }
+  ]
+}

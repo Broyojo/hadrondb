@@ -1,0 +1,41 @@
+{
+  "$schema": "../../schema/program.schema.json",
+  "slug": "battle-net",
+  "name": "Battle.net",
+  "graphicsApis": [
+    "D3D11"
+  ],
+  "arch": "32-bit",
+  "engine": "Chromium Embedded Framework",
+  "reports": [
+    {
+      "id": "2026-12-03-lacike007",
+      "rating": "issues",
+      "date": "2026-12-03",
+      "hadronVersion": "0.4.1",
+      "reporter": "Lacike007",
+      "system": {
+        "model": "MacBook Air",
+        "chip": "M4",
+        "ramGB": 24,
+        "macos": "27.2.1"
+      },
+      "launchOptions": "hadron run Battle.net.exe --js-flags=--no-freeze-flags-after-init --disable-gpu --in-process-gpu",
+      "issues": [
+        "Without --js-flags=--no-freeze-flags-after-init every renderer stops on a breakpoint at start (VirtualProtect reports an old protection V8 doesn't accept).",
+        "With the GPU in its own process the page area stays black; --disable-gpu --in-process-gpu fixes it.",
+        "Very small with Retina mode on; RetinaMode=n in the programs prefix helps.",
+        "Once stopped redrawing after an install finished; restarting it helped."
+      ],
+      "notes": "Version 2.54. The installer runs unchanged. With the three switches the launcher works: sign-in, download and install of Warcraft II: Remastered.",
+      "followUp": "Tracked in Hadron issue #232.",
+      "links": [
+        {
+          "type": "issue",
+          "url": "https://github.com/Broyojo/hadron/issues/232",
+          "title": "Battle.net launcher and Warcraft II: Remastered"
+        }
+      ]
+    }
+  ]
+}
