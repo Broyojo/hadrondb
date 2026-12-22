@@ -1,0 +1,39 @@
+{
+  "$schema": "../../schema/game.schema.json",
+  "appId": 275530,
+  "name": "Z",
+  "graphicsApis": [
+    "OpenGL"
+  ],
+  "arch": "32-bit",
+  "reports": [
+    {
+      "id": "2026-12-03-lacike007",
+      "rating": "unplayable",
+      "date": "2026-12-03",
+      "hadronVersion": "0.4.1",
+      "reporter": "Lacike007",
+      "system": {
+        "model": "MacBook Air",
+        "chip": "M4",
+        "ramGB": 24,
+        "macos": "27.2.1"
+      },
+      "graphicsApi": "OpenGL",
+      "performance": "1.8 fps in the menu (GALLIUM_HUD=fps); lower resolution or windowed doesn't help",
+      "issues": [
+        "The game draws about 2,700 small fixed-function draws a frame; on Zink and KosmicKrisp the main thread waits in eglSwapBuffers most of the time.",
+        "Steam's Properties for the game has no Compatibility tab, though Steam does start it through Hadron."
+      ],
+      "notes": "Starts and reaches the menu, but too slow to play. The swapchain errors in the log come from SDL2's probe windows and are not the cause. With Apple's OpenGL (WINE_MAC_OPENGL=cgl) it ran at about 17 fps and was playable, but that needed a local edit to scripts/play; Hadron doesn't offer that setting.",
+      "followUp": "Under investigation in Hadron issue #231.",
+      "links": [
+        {
+          "type": "issue",
+          "url": "https://github.com/Broyojo/hadron/issues/231",
+          "title": "Z: very low performance on Zink"
+        }
+      ]
+    }
+  ]
+}

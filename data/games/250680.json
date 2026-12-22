@@ -1,0 +1,60 @@
+{
+  "$schema": "../../schema/game.schema.json",
+  "appId": 250680,
+  "name": "BELOW",
+  "graphicsApis": [
+    "D3D11"
+  ],
+  "arch": "64-bit",
+  "reports": [
+    {
+      "id": "2026-11-05-prisedrabbit",
+      "rating": "well",
+      "date": "2026-11-05",
+      "hadronVersion": "0.3.2",
+      "reporter": "PrisedRabbit",
+      "system": {
+        "model": "MacBook Pro",
+        "chip": "M1 Max",
+        "ramGB": 32,
+        "macos": "27.0.1"
+      },
+      "graphicsApi": "D3D11",
+      "notes": "Reaches the main menu and is playable from Mac Steam, with the release's own runtime.",
+      "links": [
+        {
+          "type": "issue",
+          "url": "https://github.com/Broyojo/hadron/issues/105",
+          "title": "BELOW: LuaJIT low-address allocation fails"
+        }
+      ]
+    },
+    {
+      "id": "2026-10-21-prisedrabbit",
+      "rating": "broken",
+      "date": "2026-10-21",
+      "hadronVersion": "0.3.1",
+      "reporter": "PrisedRabbit",
+      "system": {
+        "model": "MacBook Pro",
+        "chip": "M1 Max",
+        "ramGB": 32,
+        "macos": "27.0.1"
+      },
+      "graphicsApi": "D3D11",
+      "notes": "Crashes during startup, before the menu. The game's LuaJIT needs 128 MB below 2 GB, and FEX's reservations had already taken that space.",
+      "followUp": "Fixed in 0.3.2 by Hadron pull request #108.",
+      "links": [
+        {
+          "type": "issue",
+          "url": "https://github.com/Broyojo/hadron/issues/105",
+          "title": "BELOW: LuaJIT low-address allocation fails"
+        },
+        {
+          "type": "pull",
+          "url": "https://github.com/Broyojo/hadron/pull/108"
+        }
+      ]
+    }
+  ]
+}

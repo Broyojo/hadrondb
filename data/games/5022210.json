@@ -1,0 +1,39 @@
+{
+  "$schema": "../../schema/game.schema.json",
+  "appId": 5022210,
+  "name": "Granule Demo",
+  "graphicsApis": [
+    "D3D11",
+    "OpenGL"
+  ],
+  "arch": "64-bit",
+  "engine": "Electron 40",
+  "reports": [
+    {
+      "id": "2026-11-17-liamthecreat0r",
+      "rating": "broken",
+      "date": "2026-11-17",
+      "hadronVersion": "0.3.3",
+      "reporter": "LiamTheCreat0r",
+      "system": {
+        "chip": "M4",
+        "ramGB": 16,
+        "macos": "27"
+      },
+      "launchOptions": "Tried --angle=gl, --angle=d3d11 and --no-overlay",
+      "issues": [
+        "The page draws one or two boot frames and never its first real frame; nothing in the window can be clicked.",
+        "The renderer process's memory grows about 150 MB/s (8.75 GB after 48 s in one run)."
+      ],
+      "notes": "The window opens and can be dragged. Same result with ANGLE on OpenGL (Zink) and on Direct3D 11 (DXMT), and with the GPU in its own process.",
+      "followUp": "A retest on 0.4.1 was asked for in Hadron issue #179.",
+      "links": [
+        {
+          "type": "issue",
+          "url": "https://github.com/Broyojo/hadron/issues/179",
+          "title": "Granule Demo: page never draws"
+        }
+      ]
+    }
+  ]
+}

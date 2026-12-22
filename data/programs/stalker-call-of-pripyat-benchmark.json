@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schema/program.schema.json",
+  "slug": "stalker-call-of-pripyat-benchmark",
+  "name": "S.T.A.L.K.E.R.: Call of Pripyat Benchmark",
+  "graphicsApis": [
+    "D3D9",
+    "D3D10",
+    "D3D11"
+  ],
+  "arch": "32-bit",
+  "engine": "X-Ray",
+  "reports": [
+    {
+      "id": "2026-12-18-dfdgsdfg",
+      "rating": "issues",
+      "date": "2026-12-18",
+      "hadronVersion": "0.4.1",
+      "reporter": "dfdgsdfg",
+      "system": {
+        "model": "MacBook Air",
+        "chip": "M1",
+        "macos": "27.0.1"
+      },
+      "graphicsApi": "D3D9",
+      "gameSettings": "Benchmark 1.6.02, renderer_r2.5, day scene",
+      "performance": "About 103 fps; about 16 fps with FEX_SMCCHECKS=full FEX_DISKCACHE=0",
+      "issues": [
+        "Black river (no water), wrong distant trees, broken volumetric, distortion and particle effects.",
+        "The renderer's LuaJIT 1.1.4 reuses code addresses, and FEX runs the stale translation, so 9 of 160 shader scripts are dropped and others are compiled in their place."
+      ],
+      "notes": "Same result with mtld3d and with other Direct3D 9 drivers. FEX_SMCCHECKS=full FEX_DISKCACHE=0 restores all 160 shaders and fixes the picture, at a sixth of the frame rate.",
+      "followUp": "Tracked in Hadron issue #278.",
+      "links": [
+        {
+          "type": "issue",
+          "url": "https://github.com/Broyojo/hadron/issues/278",
+          "title": "LuaJIT returns the previous function's result after code address reuse"
+        }
+      ]
+    }
+  ]
+}

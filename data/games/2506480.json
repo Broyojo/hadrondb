@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schema/game.schema.json",
+  "appId": 2506480,
+  "name": "Clue/Cluedo",
+  "graphicsApis": [
+    "D3D11"
+  ],
+  "arch": "64-bit",
+  "engine": "Unity",
+  "reports": [
+    {
+      "id": "2026-12-02-khayasen",
+      "rating": "well",
+      "date": "2026-12-02",
+      "hadronVersion": "0.4.1",
+      "reporter": "Khayasen",
+      "system": {
+        "model": "MacBook Neo",
+        "macos": "27.2.1"
+      },
+      "issues": [
+        "Once, selecting online multiplayer said an Internet connection is required; a day later the online lobby opened."
+      ],
+      "notes": "The first launch failed with Steam's \"Failed to start process for this game: OS Error 260\". The cause was the game's launch options in Steam; with them cleared the game starts and runs. Online multiplayer reached the lobby.",
+      "links": [
+        {
+          "type": "issue",
+          "url": "https://github.com/Broyojo/hadron/issues/219",
+          "title": "Cluedo wouldn't start with an OS error"
+        }
+      ]
+    }
+  ]
+}

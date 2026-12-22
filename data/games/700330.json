@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schema/game.schema.json",
+  "appId": 700330,
+  "name": "SCP: Secret Laboratory",
+  "graphicsApis": [
+    "D3D11"
+  ],
+  "arch": "64-bit",
+  "engine": "Unity",
+  "reports": [
+    {
+      "id": "issue-18",
+      "rating": "unplayable",
+      "date": "2026-12-02",
+      "hadronVersion": "0.4.1",
+      "reporter": "komtvr",
+      "system": {
+        "chip": "M4",
+        "ramGB": 16,
+        "macos": "27.2.1"
+      },
+      "issues": [
+        "UI is't adapted. Match cannot be started."
+      ],
+      "notes": "The game warned me that I start the game in not Windows OS. I can't reach the game settings or select a server. I've tried to change game screen resolution via Steam launch options, but the game anyway starts in full screen mode.",
+      "links": [
+        {
+          "type": "issue",
+          "url": "https://github.com/Broyojo/hadrondb/issues/18",
+          "title": "Report #18"
+        }
+      ]
+    }
+  ]
+}

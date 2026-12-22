@@ -1,0 +1,44 @@
+{
+  "$schema": "../../schema/game.schema.json",
+  "appId": 271590,
+  "name": "Grand Theft Auto V Legacy",
+  "graphicsApis": [
+    "D3D11",
+    "D3D10"
+  ],
+  "arch": "64-bit",
+  "engine": "RAGE",
+  "antiCheat": "BattlEye (GTA Online)",
+  "reports": [
+    {
+      "id": "2026-12-06-notenxvinity",
+      "rating": "broken",
+      "date": "2026-12-06",
+      "hadronVersion": "0.4.1",
+      "reporter": "NotEnxvinity",
+      "system": {
+        "model": "MacBook Pro",
+        "chip": "M5 Pro"
+      },
+      "notes": "The Rockstar Games Launcher opens a grey or black window that never draws, and the game never starts. Same for Red Dead Redemption 2, Grand Theft Auto V Legacy and Grand Theft Auto V Enhanced.",
+      "issues": [
+        "The Social Club helper's Chromium renderers crash under FEX within about a second.",
+        "The launcher draws nothing on Hadron's Direct3D 11.",
+        "The launcher's UI comes from another process as shared D3D11 textures, which need external memory that KosmicKrisp and Wine's Mac driver don't offer yet."
+      ],
+      "followUp": "Tracked in Hadron issue #253 and Mesa work item 17160.",
+      "links": [
+        {
+          "type": "issue",
+          "url": "https://github.com/Broyojo/hadron/issues/253",
+          "title": "Rockstar Games Launcher shows a blank window"
+        },
+        {
+          "type": "other",
+          "url": "https://gitlab.freedesktop.org/mesa/mesa/-/work_items/17160",
+          "title": "Mesa: external memory for KosmicKrisp"
+        }
+      ]
+    }
+  ]
+}
