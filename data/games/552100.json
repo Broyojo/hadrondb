@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schema/game.schema.json",
+  "appId": 552100,
+  "name": "Brick Rigs",
+  "graphicsApis": [
+    "D3D11"
+  ],
+  "arch": "64-bit",
+  "engine": "Unreal Engine 4",
+  "hasMacVersion": false,
+  "reports": [
+    {
+      "id": "2026-12-23-maintainer-042",
+      "rating": "issues",
+      "date": "2026-12-23",
+      "hadronVersion": "0.4.2",
+      "reporter": "maintainer",
+      "system": {
+        "model": "Mac mini (2024)",
+        "chip": "M4",
+        "ramGB": 16,
+        "macos": "27.2.1"
+      },
+      "graphicsApi": "D3D11",
+      "performance": "110-120 fps at 1920x1080 in the menu and in a game on the default map, default settings.",
+      "issues": [
+        "Stays on its splash screen in about two launches out of three: a deadlock in Wine's Mac driver between the splash thread and the main thread. Stop it from Steam and launch again."
+      ],
+      "notes": "Launched through Steam on the 0.4.2 release candidate. Walked around the default map: keyboard, mouse look, the pause menu and Cmd-Tab out and back work, with sound. Peak memory 2.1 GB.",
+      "followUp": "Fixed in Hadron's Wine patch 0084 (findings #138), not yet in a release."
+    }
+  ]
+}
