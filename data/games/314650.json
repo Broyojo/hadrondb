@@ -6,5 +6,26 @@
     "OpenGL"
   ],
   "arch": "64-bit",
-  "reports": []
+  "reports": [
+    {
+      "id": "2026-12-22-maintainer-042",
+      "rating": "well",
+      "date": "2026-12-22",
+      "hadronVersion": "0.4.2",
+      "reporter": "maintainer",
+      "system": {
+        "model": "Mac mini (2024)",
+        "chip": "M4",
+        "ramGB": 16,
+        "macos": "27.2.1"
+      },
+      "graphicsApi": "OpenGL",
+      "performance": "60 fps at Saturn.",
+      "issues": [
+        "The first start builds shaders for about 4 minutes before it renders.",
+        "Peak memory 11.5 GB, a lot for a 16 GB Mac."
+      ],
+      "notes": "Launched through Steam on the 0.4.2 release candidate. OpenGL on Zink. Renders correctly."
+    }
+  ]
 }

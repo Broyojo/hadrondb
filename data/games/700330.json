@@ -9,6 +9,26 @@
   "engine": "Unity",
   "reports": [
     {
+      "id": "2026-12-22-maintainer-042",
+      "rating": "unplayable",
+      "date": "2026-12-22",
+      "hadronVersion": "0.4.2",
+      "reporter": "maintainer",
+      "system": {
+        "model": "Mac mini (2024)",
+        "chip": "M4",
+        "ramGB": 16,
+        "macos": "27.2.1"
+      },
+      "graphicsApi": "D3D11",
+      "gameSettings": "1920x1080",
+      "performance": "Not measured.",
+      "issues": [
+        "Uses about 11.5 GB of memory at the main menu."
+      ],
+      "notes": "Launched through Steam on the 0.4.2 release candidate. The menu now fits the screen and the UI is usable at 1080p. Only the menu was tried: the game is online-only and no match was played, so this rating is a floor until someone plays a match."
+    },
+    {
       "id": "issue-18",
       "rating": "unplayable",
       "date": "2026-12-02",
