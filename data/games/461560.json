@@ -23,7 +23,7 @@
       },
       "graphicsApi": "D3D11",
       "performance": "60 fps.",
-      "notes": "Launched through Steam on the 0.4.2 release candidate. Peak memory 0.7 GB."
+      "notes": "Launched through Steam on the 0.4.2 release candidate. Rechecked on 23 December into a new game: the launcher, the menu, Cmd-Tab and sound work. Peak memory 0.8 GB."
     }
   ]
 }

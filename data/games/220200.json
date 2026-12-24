@@ -22,8 +22,8 @@
         "macos": "27.2.1"
       },
       "graphicsApi": "D3D11",
-      "performance": "59 fps.",
-      "notes": "Launched through Steam on the 0.4.2 release candidate. Peak memory 5.1 GB."
+      "performance": "60 fps in the menu and in flight.",
+      "notes": "Launched through Steam on the 0.4.2 release candidate. Rechecked on 23 December in a scenario on the Mun: the mouse wheel and trackpad scroll the scenario list, wheel zoom, keyboard, Cmd-Tab and sound work. Peak memory 5.0 GB."
     }
   ]
 }

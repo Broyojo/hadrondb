@@ -23,7 +23,10 @@
       },
       "graphicsApi": "D3D9",
       "performance": "60 fps.",
-      "notes": "Launched through Steam on the 0.4.2 release candidate. Terraria is an XNA game; under Wine, Wine Mono's FNA stands in for XNA, and it drew through Direct3D 9 (mtld3d). Peak memory about 4 GB."
+      "notes": "Launched through Steam on the 0.4.2 release candidate. Terraria is an XNA game; under Wine, Wine Mono's FNA stands in for XNA, and it drew through Direct3D 9 (mtld3d). Rechecked on 23 December: 60 fps in the menu and in a new world, the mouse wheel moves the hotbar, Cmd-Tab and sound work. Peak memory 4.9 GB.",
+      "issues": [
+        "About one start in three hangs before the menu; starting it again works."
+      ]
     }
   ]
 }

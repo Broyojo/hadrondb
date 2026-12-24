@@ -23,7 +23,7 @@
       },
       "graphicsApi": "D3D9",
       "performance": "About 30 fps, the game's own frame cap.",
-      "notes": "Launched through Steam on the 0.4.2 release candidate. Peak memory 1.0 GB."
+      "notes": "Launched through Steam on the 0.4.2 release candidate. Rechecked on 23 December to the naming screen: the keyboard, F4 fullscreen and sound work. Peak memory 1.0 GB."
     }
   ]
 }

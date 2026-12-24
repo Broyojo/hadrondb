@@ -21,8 +21,8 @@
         "macos": "27.2.1"
       },
       "graphicsApi": "D3D12",
-      "performance": "Menu about 33 fps; sandbox 39-43 fps.",
-      "notes": "Launched through Steam on the 0.4.2 release candidate. Runs well in the sandbox. Peak memory 4.9 GB."
+      "performance": "Menu about 34 fps; sandbox about 40 fps.",
+      "notes": "Launched through Steam on the 0.4.2 release candidate. Rechecked on 23 December in the Lee Chemicals sandbox: walking, tools, the mouse wheel, Cmd-Tab and sound work. The game is limited by the GPU on a Mac mini M4. Peak memory 4.9 GB."
     },
     {
       "id": "2026-11-25-maintainer-040",

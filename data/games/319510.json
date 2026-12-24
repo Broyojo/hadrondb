@@ -22,7 +22,7 @@
       },
       "graphicsApi": "D3D9",
       "performance": "60 fps.",
-      "notes": "Launched through Steam on the 0.4.2 release candidate. Peak memory 1.6 GB."
+      "notes": "Launched through Steam on the 0.4.2 release candidate. Rechecked on 23 December on Night 1: the door lights, the camera map, Cmd-Tab and sound work. Peak memory 1.8 GB."
     },
     {
       "id": "2026-11-25-maintainer-040",

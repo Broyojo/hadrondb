@@ -22,8 +22,8 @@
         "macos": "27.2.1"
       },
       "graphicsApi": "D3D11",
-      "performance": "49-55 fps.",
-      "notes": "Launched through Steam on the 0.4.2 release candidate. Peak memory 5.8 GB."
+      "performance": "About 55 fps in the menu.",
+      "notes": "Launched through Steam on the 0.4.2 release candidate. Rechecked on 23 December in the menu only: the mouse wheel and trackpad scroll the options, and Cmd-Tab works. Peak memory 2.1 GB at the menu."
     },
     {
       "id": "2026-11-13-thelinuxexperiment",

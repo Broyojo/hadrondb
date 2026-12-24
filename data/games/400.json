@@ -25,7 +25,7 @@
       },
       "graphicsApi": "D3D9",
       "performance": "60 fps.",
-      "notes": "Launched through Steam on the 0.4.2 release candidate. Peak memory 1.6 GB."
+      "notes": "Launched through Steam on the 0.4.2 release candidate. Rechecked on 23 December: captions are sharp at 1x and with Retina mode at 2x, the mouse wheel scrolls menus, Cmd-Tab minimises and restores the game, and sound works. Peak memory 1.6 GB."
     },
     {
       "id": "2026-10-05-maintainer",

@@ -22,11 +22,11 @@
         "macos": "27.2.1"
       },
       "graphicsApi": "OpenGL",
-      "performance": "Menu about 11 fps; in game 55-60 fps.",
+      "performance": "Menu about 10 fps; in game 55-60 fps.",
       "issues": [
         "The main menu runs at about 11 fps; gameplay is not affected."
       ],
-      "notes": "Launched through Steam on the 0.4.2 release candidate. OpenGL on Zink. Peak memory 1.9 GB."
+      "notes": "Launched through Steam on the 0.4.2 release candidate. OpenGL on Zink. Rechecked on 23 December: the tram ride at 55-60 fps, mouse look, Cmd-Tab out and back, and sound work. Peak memory 2.4 GB."
     },
     {
       "id": "2026-10-11-maintainer",

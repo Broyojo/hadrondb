@@ -20,12 +20,12 @@
         "macos": "27.2.1"
       },
       "graphicsApi": "OpenGL",
-      "performance": "60 fps at Saturn.",
+      "performance": "60 fps in the menu; about 27 fps at Saturn, limited by the GPU on a Mac mini M4.",
       "issues": [
-        "The first start builds shaders for about 4 minutes before it renders.",
-        "Peak memory 11.5 GB, a lot for a 16 GB Mac."
+        "The first start builds shaders for about 4 minutes before it renders, and the first start after a Hadron update did it again and reached 12 GB.",
+        "Peak memory 7.2 GB after that, a lot for a 16 GB Mac."
       ],
-      "notes": "Launched through Steam on the 0.4.2 release candidate. OpenGL on Zink. Renders correctly."
+      "notes": "Launched through Steam on the 0.4.2 release candidate. OpenGL on Zink. Rechecked on 23 December at Saturn: the mouse wheel and trackpad change speed, Cmd-Tab and sound work."
     }
   ]
 }
