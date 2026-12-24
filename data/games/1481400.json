@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schema/game.schema.json",
+  "appId": 1481400,
+  "name": "Dagon: by H. P. Lovecraft",
+  "graphicsApis": [
+    "D3D11"
+  ],
+  "arch": "64-bit",
+  "engine": "Unity",
+  "hasMacVersion": false,
+  "reports": [
+    {
+      "id": "2026-12-23-maintainer-042",
+      "rating": "well",
+      "date": "2026-12-23",
+      "hadronVersion": "0.4.2",
+      "reporter": "maintainer",
+      "system": {
+        "model": "Mac mini (2024)",
+        "chip": "M4",
+        "ramGB": 16,
+        "macos": "27.2.1"
+      },
+      "graphicsApi": "D3D11",
+      "performance": "60 fps (vsync) at 1920x1080 in the menu and a new game, default settings. At 2x Retina the game picks 3840x2160 and runs at about 17 fps; a lower resolution in its options fixes that.",
+      "notes": "Launched through Steam on the 0.4.2 release candidate. Started a new game: mouse look, clicking objects, right-click focus, captions, mouse wheel and trackpad scrolling in the resolution list, windowed and fullscreen at 1280x720, Cmd-Tab out and back, sound and quitting work. Peak memory 4.5 GB."
+    }
+  ]
+}

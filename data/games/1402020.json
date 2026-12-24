@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schema/game.schema.json",
+  "appId": 1402020,
+  "name": "SCP: Labrat",
+  "graphicsApis": [
+    "D3D11"
+  ],
+  "arch": "64-bit",
+  "engine": "Unity",
+  "hasMacVersion": false,
+  "reports": [
+    {
+      "id": "2026-12-23-maintainer-042",
+      "rating": "well",
+      "date": "2026-12-23",
+      "hadronVersion": "0.4.2",
+      "reporter": "maintainer",
+      "system": {
+        "model": "Mac mini (2024)",
+        "chip": "M4",
+        "ramGB": 16,
+        "macos": "27.2.1"
+      },
+      "graphicsApi": "D3D11",
+      "performance": "About 68 fps at 1920x1080 on High in a new Safe game; the menu runs uncapped at 550-620 fps.",
+      "notes": "Launched through Steam on the 0.4.2 release candidate, singleplayer only. Typing a save name, walking, mouse look, the menus, Cmd-Tab and sound work, and the menu is sharp at 2x Retina (3840x2160, over 200 fps). The game has no windowed setting. Peak memory 9.3 GB, of which 3.1 GB resident."
+    }
+  ]
+}
