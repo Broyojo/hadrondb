@@ -23,7 +23,10 @@
       },
       "graphicsApi": "D3D11",
       "performance": "About 55 fps in the menu.",
-      "notes": "Launched through Steam on the 0.4.2 release candidate. Rechecked on 23 December in the menu only: the mouse wheel and trackpad scroll the options, and Cmd-Tab works. Peak memory 2.1 GB at the menu."
+      "notes": "Launched through Steam on the 0.4.2 release candidate. Rechecked on 23 December in the menu only: the mouse wheel and trackpad scroll the options, and Cmd-Tab works. Peak memory 2.1 GB at the menu. On 24 December, on later release candidate builds with msync on (0.4.2's default): a new Creative game, inside the lifepod, peak memory 5.6 GB; nothing hung, and the log had no audio errors.",
+      "issues": [
+        "Very slow trackpad scrolling can still, rarely, move a step the wrong way (seen on a MacBook). Earlier candidate builds did it often; 0.4.2's fix (Hadron findings #139) leaves only this."
+      ]
     },
     {
       "id": "2026-11-13-thelinuxexperiment",

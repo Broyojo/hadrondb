@@ -23,10 +23,7 @@
       },
       "graphicsApi": "D3D9",
       "performance": "60 fps.",
-      "notes": "Launched through Steam on the 0.4.2 release candidate. Terraria is an XNA game; under Wine, Wine Mono's FNA stands in for XNA, and it drew through Direct3D 9 (mtld3d). Rechecked on 23 December: 60 fps in the menu and in a new world, the mouse wheel moves the hotbar, Cmd-Tab and sound work. Peak memory 4.9 GB.",
-      "issues": [
-        "About one start in three hangs before the menu; starting it again works."
-      ]
+      "notes": "Launched through Steam on the 0.4.2 release candidate. Terraria is an XNA game; under Wine, Wine Mono's FNA stands in for XNA, and it drew through Direct3D 9 (mtld3d). Rechecked on 23 December: 60 fps in the menu and in a new world, the mouse wheel moves the hotbar, Cmd-Tab and sound work. Peak memory 4.9 GB. Earlier candidate builds hung before the menu in about one start in three; that is fixed (Hadron findings #150). On 24 December, on a later release candidate build through Steam: 6 of 6 cold starts reached the menu. With msync on (0.4.2's default), 3 of 3 starts and a new world played; nothing hung, and the log had no audio errors."
     }
   ]
 }

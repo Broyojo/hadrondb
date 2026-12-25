@@ -24,11 +24,10 @@
       "graphicsApi": "D3D9",
       "performance": "200-220 fps at 1920x1080 on a local server (dm_lockdown); about 400 fps in the menu.",
       "issues": [
-        "Quitting after playing a map crashes the game and leaves Wine's \"Program Error\" dialog open; Steam shows the game as running until you click OK.",
-        "Trackpad swipes do not scroll lists in the options (the mouse wheel does)."
+        "Quitting after playing a map crashes the game. On the build tested, Wine's \"Program Error\" dialog then stayed open and Steam showed the game as running until you clicked OK."
       ],
       "notes": "Launched through Steam on the 0.4.2 release candidate, the 64-bit Windows build, on a LAN server of its own. Moving, shooting, switching weapons with the wheel and the trackpad, chat, windowed mode, Cmd-Tab and sound work. Peak memory 1.6 GB.",
-      "followUp": "The trackpad fix (Hadron findings #139) is in the release candidate after this build; the crash dialog is removed by Hadron's Wine patch 0091 (findings #146). The crash on quit itself is open."
+      "followUp": "0.4.2 includes Hadron's Wine patch 0091, which removes the crash dialog (findings #146); not yet rechecked with this game. The crash on quit itself is open. Trackpad swipes did not scroll the options' key list on this build; the fix (findings #139) is in 0.4.2 and was checked in Half-Life Deathmatch: Source."
     }
   ]
 }

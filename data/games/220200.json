@@ -23,7 +23,7 @@
       },
       "graphicsApi": "D3D11",
       "performance": "60 fps in the menu and in flight.",
-      "notes": "Launched through Steam on the 0.4.2 release candidate. Rechecked on 23 December in a scenario on the Mun: the mouse wheel and trackpad scroll the scenario list, wheel zoom, keyboard, Cmd-Tab and sound work. Peak memory 5.0 GB."
+      "notes": "Launched through Steam on the 0.4.2 release candidate. Rechecked on 23 December in a scenario on the Mun: the mouse wheel and trackpad scroll the scenario list, wheel zoom, keyboard, Cmd-Tab and sound work. Peak memory 5.0 GB. On 24 December, on a later release candidate build through Steam with msync on (0.4.2's default): a ship launched from the pad; nothing hung, and the log had no audio errors."
     }
   ]
 }

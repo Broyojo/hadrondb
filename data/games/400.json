@@ -25,7 +25,17 @@
       },
       "graphicsApi": "D3D9",
       "performance": "60 fps.",
-      "notes": "Launched through Steam on the 0.4.2 release candidate. Rechecked on 23 December: captions are sharp at 1x and with Retina mode at 2x, the mouse wheel scrolls menus, Cmd-Tab minimises and restores the game, and sound works. Peak memory 1.6 GB."
+      "notes": "Launched through Steam on the 0.4.2 release candidate. Rechecked on 23 December: captions are sharp at 1x and with Retina mode at 2x, the mouse wheel scrolls menus, Cmd-Tab minimises and restores the game, and sound works. Peak memory 1.6 GB. On 24 December, on later release candidate builds: New Game to the first chamber, italic captions sharp at full resolution, mouse look; played again with msync on (0.4.2's default): nothing hung, and the log had no audio errors.",
+      "issues": [
+        "Without raw input the mouse is less sensitive when the game runs below the screen's resolution (seen on a MacBook). m_rawinput 1 in the console makes it the same at every resolution."
+      ],
+      "links": [
+        {
+          "type": "issue",
+          "url": "https://github.com/Broyojo/hadron/issues/283",
+          "title": "Mouse is less sensitive at lower resolutions without raw input"
+        }
+      ]
     },
     {
       "id": "2026-10-05-maintainer",

@@ -22,7 +22,7 @@
       },
       "graphicsApi": "D3D9",
       "performance": "60 fps.",
-      "notes": "Launched through Steam on the 0.4.2 release candidate. Rechecked on 23 December on Night 1: the door lights, the camera map, Cmd-Tab and sound work. Peak memory 1.8 GB."
+      "notes": "Launched through Steam on the 0.4.2 release candidate. Rechecked on 23 December on Night 1: the door lights, the camera map, Cmd-Tab and sound work. Peak memory 1.8 GB. On 24 December, on a later release candidate build through Steam with msync on (0.4.2's default): Night 1; nothing hung, and the log had no audio errors."
     },
     {
       "id": "2026-11-25-maintainer-040",

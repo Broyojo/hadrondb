@@ -22,7 +22,7 @@
       },
       "graphicsApi": "D3D11",
       "performance": "60 fps.",
-      "notes": "Launched through Steam on the 0.4.2 release candidate. Rechecked on 23 December in freeplay on the Skeld: walking, text, Cmd-Tab and sound work. Peak memory 2.0 GB."
+      "notes": "Launched through Steam on the 0.4.2 release candidate. Rechecked on 23 December in freeplay on the Skeld: walking, text, Cmd-Tab and sound work. Peak memory 2.0 GB. On 24 December, on a later release candidate build through Steam with msync on (0.4.2's default): freeplay; nothing hung, and the log had no audio errors."
     },
     {
       "id": "2026-11-25-maintainer-040",
