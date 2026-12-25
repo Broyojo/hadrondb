@@ -1,0 +1,36 @@
+{
+  "$schema": "../../schema/game.schema.json",
+  "appId": 298180,
+  "name": "The Desolate Hope",
+  "graphicsApis": [
+    "other"
+  ],
+  "arch": "32-bit",
+  "reports": [
+    {
+      "id": "issue-27",
+      "rating": "perfect",
+      "date": "2026-12-24",
+      "hadronVersion": "0.4.2",
+      "reporter": "Vellixd",
+      "system": {
+        "model": "MacBook Pro 16-inch (Late 2021)",
+        "chip": "M1 Pro",
+        "ramGB": 16,
+        "macos": "27.3.1"
+      },
+      "graphicsApi": "other",
+      "retinaMode": "on",
+      "gameSettings": "1280x720 (non-scaled), fullscreen",
+      "performance": "30-45 fps, sometimes goes to 60, no dips (capped at 60)",
+      "notes": "the game is fully playable and completable. though i wouldn't say it's a hard game (literally has a manual for it), the only difficulties i found was with performance (blaming my RAM size), the game itself runs perfectly",
+      "links": [
+        {
+          "type": "issue",
+          "url": "https://github.com/Broyojo/hadrondb/issues/27",
+          "title": "Report #27"
+        }
+      ]
+    }
+  ]
+}
