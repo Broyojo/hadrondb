@@ -41,6 +41,8 @@ export const CHIP_OPTIONS = [...CHIPS, CHIP_OTHER];
 export const RETINA_OPTIONS = ["On (Hadron's default)", "Off (RetinaMode=n)", "Not known"];
 
 const NO_RESPONSE = "_No response_";
+/** What GitHub writes for an optional dropdown left unanswered. */
+const NO_CHOICE = "None";
 const MAX_TEXT = 3000;
 
 export interface IssueInfo {
@@ -122,6 +124,10 @@ export function parseIssue(issue: IssueInfo): ParseResult {
     if (v.length > MAX_TEXT) errors.push(`${FIELDS[id]}: keep it under ${MAX_TEXT} characters.`);
     return v;
   };
+  const choice = (id: FieldId): string => {
+    const v = value(id);
+    return v === NO_CHOICE ? "" : v;
+  };
   const required = (id: FieldId): string => {
     const v = value(id);
     if (!v) errors.push(`${FIELDS[id]}: this is required.`);
@@ -167,14 +173,14 @@ export function parseIssue(issue: IssueInfo): ParseResult {
     errors.push(`${FIELDS.hadronVersion}: "${versionRaw}" isn't a version such as 0.3.3 (hadron status prints it).`);
   }
 
-  const apiRaw = value("graphicsApi");
+  const apiRaw = choice("graphicsApi");
   let graphicsApi: GraphicsApi | undefined;
   if (apiRaw) {
     graphicsApi = graphicsApiByLabel(apiRaw);
     if (!graphicsApi) errors.push(`${FIELDS.graphicsApi}: "${apiRaw}" isn't one of the options.`);
     if (graphicsApi === "unknown") graphicsApi = undefined;
   }
-  const archRaw = value("arch");
+  const archRaw = choice("arch");
   const arch: Arch = archRaw === "32-bit" || archRaw === "64-bit" ? archRaw : "unknown";
   const antiCheatRaw = textValue("antiCheat");
   const antiCheat = antiCheatRaw && !/^(none|no|n\/a|-)$/i.test(antiCheatRaw) ? antiCheatRaw : undefined;
@@ -195,7 +201,7 @@ export function parseIssue(issue: IssueInfo): ParseResult {
   const macosRaw = required("macos");
   const macosMatch = /\b(\d{2}(?:\.\d+){0,2})\b/.exec(macosRaw);
   if (macosRaw && !macosMatch) errors.push(`${FIELDS.macos}: "${macosRaw}" isn't a version such as 27.0.1.`);
-  const retinaRaw = value("retina");
+  const retinaRaw = choice("retina");
   const retinaMode = retinaRaw.startsWith("On") ? "on" : retinaRaw.startsWith("Off") ? "off" : undefined;
 
   // Free text.
