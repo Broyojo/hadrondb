@@ -1,0 +1,36 @@
+{
+  "$schema": "../../schema/game.schema.json",
+  "appId": 3789560,
+  "name": "Paper Pusher",
+  "graphicsApis": [
+    "other"
+  ],
+  "arch": "unknown",
+  "reports": [
+    {
+      "id": "issue-29",
+      "rating": "perfect",
+      "date": "2026-12-24",
+      "hadronVersion": "0.4.2",
+      "reporter": "Vellixd",
+      "system": {
+        "model": "MacBook Pro 16-inch (Late 2021)",
+        "chip": "M1 Pro",
+        "ramGB": 16,
+        "macos": "27.3.1"
+      },
+      "graphicsApi": "other",
+      "retinaMode": "on",
+      "gameSettings": "native (3456x2234) or /2 native",
+      "performance": "120, it's alright",
+      "notes": "opened the game, played it on all endings with no problems (tbh i'm starting to notice a pattern: when the game is built on Unity it works fine on all platforms, but god forbid a man launch a game on UE...)",
+      "links": [
+        {
+          "type": "issue",
+          "url": "https://github.com/Broyojo/hadrondb/issues/29",
+          "title": "Report #29"
+        }
+      ]
+    }
+  ]
+}
