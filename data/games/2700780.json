@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schema/game.schema.json",
+  "appId": 2700780,
+  "name": "my eyes deceive",
+  "graphicsApis": [
+    "unknown"
+  ],
+  "arch": "64-bit",
+  "reports": [
+    {
+      "id": "issue-28",
+      "rating": "perfect",
+      "date": "2026-12-24",
+      "hadronVersion": "0.4.2",
+      "reporter": "Vellixd",
+      "system": {
+        "model": "MacBook Pro 16-inch (Late 2021)",
+        "chip": "M1 Pro",
+        "ramGB": 16,
+        "macos": "27.3.1"
+      },
+      "retinaMode": "on",
+      "gameSettings": "resolution assuming native (3456x2234)",
+      "performance": "120 fps stable",
+      "notes": "the game works just as good as on any other system (i'd say that's a bad thing for what the game is...). completed it twice for both endings, works great",
+      "links": [
+        {
+          "type": "issue",
+          "url": "https://github.com/Broyojo/hadrondb/issues/28",
+          "title": "Report #28"
+        }
+      ]
+    }
+  ]
+}
