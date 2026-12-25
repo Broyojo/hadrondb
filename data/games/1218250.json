@@ -1,0 +1,38 @@
+{
+  "$schema": "../../schema/game.schema.json",
+  "appId": 1218250,
+  "name": "We Went Back",
+  "graphicsApis": [
+    "unknown"
+  ],
+  "arch": "unknown",
+  "reports": [
+    {
+      "id": "issue-31",
+      "rating": "well",
+      "date": "2026-12-24",
+      "hadronVersion": "0.4.2",
+      "reporter": "Vellixd",
+      "system": {
+        "model": "MacBook Pro 16-inch (Late 2021)",
+        "chip": "M1 Pro",
+        "ramGB": 16,
+        "macos": "27.3.1"
+      },
+      "retinaMode": "on",
+      "gameSettings": "1920x1200, fullscreen",
+      "performance": "ranging anywhere from 3 to 30 fps, it felt HORRIBLE",
+      "issues": [
+        "performance issue due to high memory use and poor game optimization"
+      ],
+      "notes": "i opened the game, it looked fine, so i started the story. it went fine for maybe 1-2 min and then it was running so badly in terms of framerates that i could not stand walking in 12 fps and exited the game. thank god i did so. anyone with 24+ gb ram is welcome to test this atrocity, and so is anyone with more capable gpu's (e.g. Max/Ultra chips)",
+      "links": [
+        {
+          "type": "issue",
+          "url": "https://github.com/Broyojo/hadrondb/issues/31",
+          "title": "Report #31"
+        }
+      ]
+    }
+  ]
+}
