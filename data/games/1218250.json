@@ -9,9 +9,9 @@
   "reports": [
     {
       "id": "issue-31",
-      "rating": "well",
+      "rating": "unplayable",
       "date": "2026-12-24",
-      "hadronVersion": "0.4.2",
+      "hadronVersion": "0.4.1",
       "reporter": "Vellixd",
       "system": {
         "model": "MacBook Pro 16-inch (Late 2021)",
@@ -25,7 +25,7 @@
       "issues": [
         "performance issue due to high memory use and poor game optimization"
       ],
-      "notes": "i opened the game, it looked fine, so i started the story. it went fine for maybe 1-2 min and then it was running so badly in terms of framerates that i could not stand walking in 12 fps and exited the game. thank god i did so. anyone with 24+ gb ram is welcome to test this atrocity, and so is anyone with more capable gpu's (e.g. Max/Ultra chips)",
+      "notes": "i opened the game, it looked fine, so i started the story. it went fine for maybe 1-2 min and then it was running so badly in terms of framerates that i could not stand walking in 12 fps and exited the game. thank god i did so. anyone with 24+ gb ram is welcome to test this atrocity, and so is anyone with more capable gpu's (e.g. Max/Ultra chips) Run on Hadron 0.4.1 with the Steam setup fix from the 0.4.2 release candidate branch copied in by hand, as the reporter said on Hadron's Discord on 23 December; the form said 0.4.2, which was not out yet. Rated Runs well on the form; listed here as Starts but unplayable, which is what the report describes.",
       "links": [
         {
           "type": "issue",
