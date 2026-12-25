@@ -27,7 +27,7 @@
       "issues": [
         "artifacts on the screen that move and blink and change when the image under them changes (assuming vulkan rendering issue or game engine quirk)"
       ],
-      "notes": "opened the game, was met with the usual menu that works just fine, but in game was immediately met with heavy artifacts that though are ugly, don't make the game unplayable. completed it with no issues. if artifacts are fixed it'll run as on windows Run on Hadron 0.4.1 with the Steam setup fix from the 0.4.2 release candidate branch copied in by hand, as the reporter said on Hadron's Discord on 23 December; the form said 0.4.2, which was not out yet.",
+      "notes": "opened the game, was met with the usual menu that works just fine, but in game was immediately met with heavy artifacts that though are ugly, don't make the game unplayable. completed it with no issues. if artifacts are fixed it'll run as on windows. Run on Hadron 0.4.1 with the Steam setup fix from the 0.4.2 release candidate branch copied in by hand, as the reporter said on Hadron's Discord on 23 December; the form said 0.4.2, which was not out yet.",
       "links": [
         {
           "type": "issue",
