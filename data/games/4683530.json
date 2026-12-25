@@ -11,7 +11,7 @@
       "id": "issue-26",
       "rating": "unplayable",
       "date": "2026-12-24",
-      "hadronVersion": "0.4.2",
+      "hadronVersion": "0.4.1",
       "reporter": "Vellixd",
       "system": {
         "model": "MacBook Pro 16-inch (Late 2021)",
@@ -25,7 +25,7 @@
         "very high memory use, hadron's watchdog starts barking at it (but the crash doesn't come from here)",
         "crash reports lead to the version of lumen that is used in this game not being supported on my mac due to hardware limitations in the gpu (and all other macs with m1 and m2 chips, apparently it WOULD work on m3 and above. requires testing). even more, workarounds like setting other versions of lumen in launch options do not work either. that may be due to the game not having fallbacks, and that would not be fixable on out side. requires testing"
       ],
-      "notes": "tried opening the game, it launched, but after the world starts rendering - immediate crash. workarounds don't do much, more in the issues",
+      "notes": "tried opening the game, it launched, but after the world starts rendering - immediate crash. workarounds don't do much, more in the issues Run on Hadron 0.4.1 with the Steam setup fix from the 0.4.2 release candidate branch copied in by hand, as the reporter said on Hadron's Discord on 23 December; the form said 0.4.2, which was not out yet.",
       "links": [
         {
           "type": "issue",
