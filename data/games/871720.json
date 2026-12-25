@@ -9,6 +9,22 @@
   "engine": "Clickteam Fusion",
   "reports": [
     {
+      "id": "2026-12-22-maintainer-042",
+      "rating": "well",
+      "date": "2026-12-22",
+      "hadronVersion": "0.4.2",
+      "reporter": "maintainer",
+      "system": {
+        "model": "Mac mini (2024)",
+        "chip": "M4",
+        "ramGB": 16,
+        "macos": "27.2.1"
+      },
+      "graphicsApi": "D3D9",
+      "performance": "60 fps.",
+      "notes": "Launched through Steam on the 0.4.2 release candidate. Rechecked on 23 December: tooltips are drawn cleanly, and the office, the monitor key and sound work. Peak memory 1.9 GB. On 24 December, on a later release candidate build through Steam with msync on (0.4.2's default): two nights; nothing hung, and the log had no audio errors."
+    },
+    {
       "id": "2026-11-25-maintainer-040",
       "rating": "well",
       "date": "2026-11-25",

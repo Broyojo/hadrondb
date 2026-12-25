@@ -10,6 +10,32 @@
   "hasMacVersion": true,
   "reports": [
     {
+      "id": "2026-12-22-maintainer-042",
+      "rating": "well",
+      "date": "2026-12-22",
+      "hadronVersion": "0.4.2",
+      "reporter": "maintainer",
+      "system": {
+        "model": "Mac mini (2024)",
+        "chip": "M4",
+        "ramGB": 16,
+        "macos": "27.2.1"
+      },
+      "graphicsApi": "OpenGL",
+      "performance": "Menu 60 fps (about 10 on the first candidate builds); in game 55-60 fps.",
+      "issues": [
+        "Moving the mouse fast in game can show a large Mac pointer in the middle of the screen (seen on a MacBook). Turning off macOS's \"Shake mouse pointer to locate\" is the likely way around it, not yet confirmed."
+      ],
+      "notes": "Launched through Steam on the 0.4.2 release candidate. OpenGL on Zink. Rechecked on 23 December: the tram ride at 55-60 fps, mouse look, Cmd-Tab out and back, and sound work. Peak memory 2.4 GB. On 24 December, on a later release candidate build: the menu at 60 fps instead of about 10 (Hadron findings #149), and started windowed at the screen's size (-windowed -w 1920 -h 1080) the menu is drawn instead of a black window (findings #148); Cmd-Tab away and back works. Peak memory 1.0 GB in the menu, 1.3 GB windowed. Played again the same day with msync on (0.4.2's default): nothing hung, and the log had no audio errors.",
+      "links": [
+        {
+          "type": "issue",
+          "url": "https://github.com/Broyojo/hadron/issues/282",
+          "title": "Fast mouse movement shows a big Mac pointer"
+        }
+      ]
+    },
+    {
       "id": "2026-10-11-maintainer",
       "rating": "issues",
       "date": "2026-10-11",

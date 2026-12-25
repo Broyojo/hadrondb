@@ -25,6 +25,7 @@
         "Crashes before window can be drawn."
       ],
       "notes": "When clicking play on Steam application terminates before a window can be drawn. See attached log:\n\n[Hadron-report-20261126-194711.zip](https://github.com/user-attachments/files/35490771/Hadron-report-20261126-194711.zip)",
+      "followUp": "0.4.2 answers Steam's legacy DRM (CEG) start handshake, as Proton does (Hadron issue #214, findings #142). Not yet confirmed in this game.",
       "links": [
         {
           "type": "issue",
@@ -34,6 +35,11 @@
         {
           "type": "discord",
           "url": "https://discord.com/channels/1556865251033747507/1575694538297712692"
+        },
+        {
+          "type": "issue",
+          "url": "https://github.com/Broyojo/hadron/issues/214",
+          "title": "Call of Duty: Black Ops exits with status 173 at start"
         }
       ]
     }

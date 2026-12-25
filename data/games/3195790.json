@@ -31,7 +31,7 @@
         "Memory footprint about 7.5 GB on a 16 GB Mac; memory pressure at warn and swap growing during play."
       ],
       "notes": "Unity rejects Direct3D 12 (it wants feature level 12.1, vkd3d-proton reports 12.0) and runs on Direct3D 11 through DXMT. Hardware TSO was played for a few minutes with no visual glitches seen.",
-      "followUp": "The disk cache mixing the two TSO modes is tracked in Hadron issue #270.",
+      "followUp": "0.4.2 keeps separate FEX code caches for hardware and emulated memory ordering, and turns hardware TSO on by default (Hadron findings #128 and #145, issue #270). Not yet retested in this game.",
       "links": [
         {
           "type": "issue",

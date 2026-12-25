@@ -1,0 +1,45 @@
+{
+  "$schema": "../../schema/game.schema.json",
+  "appId": 1054340,
+  "name": "Logic World",
+  "graphicsApis": [
+    "D3D11"
+  ],
+  "arch": "64-bit",
+  "engine": "Unity",
+  "hasMacVersion": true,
+  "reports": [
+    {
+      "id": "2026-12-22-maintainer-042-dev",
+      "rating": "well",
+      "date": "2026-12-22",
+      "hadronVersion": "0.4.2-dev",
+      "reporter": "maintainer",
+      "system": {
+        "model": "Mac mini (2024)",
+        "chip": "M4",
+        "ramGB": 16,
+        "macos": "27.2.1"
+      },
+      "graphicsApi": "D3D11",
+      "performance": "60 fps in the menu, also at 4K with Retina mode on.",
+      "notes": "Launched through Steam on a 0.4.2 test build from the day the release candidate was made. Only the menu was tried."
+    },
+    {
+      "id": "2026-12-23-maintainer-042",
+      "rating": "well",
+      "date": "2026-12-23",
+      "hadronVersion": "0.4.2",
+      "reporter": "maintainer",
+      "system": {
+        "model": "Mac mini (2024)",
+        "chip": "M4",
+        "ramGB": 16,
+        "macos": "27.2.1"
+      },
+      "graphicsApi": "D3D11",
+      "performance": "60 fps at 1920x1080 in the menu and a new sandbox.",
+      "notes": "Launched through Steam on the 0.4.2 release candidate, with the Windows version forced in Steam's Compatibility settings. In a new Grasslands sandbox: the mouse wheel and trackpad both scroll the world list and switch hotbar slots; typing, mouse look, walking, Cmd-Tab, sound and quitting work. Peak memory 3.8 GB."
+    }
+  ]
+}

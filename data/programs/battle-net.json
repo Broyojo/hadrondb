@@ -28,7 +28,7 @@
         "Once stopped redrawing after an install finished; restarting it helped."
       ],
       "notes": "Version 2.54. The installer runs unchanged. With the three switches the launcher works: sign-in, download and install of Warcraft II: Remastered.",
-      "followUp": "Tracked in Hadron issue #232.",
+      "followUp": "0.4.2 fixes the renderers' stop on V8's protection check (Hadron findings #87). The GPU process still can't draw into the launcher's window, so --disable-gpu --in-process-gpu are still needed. Not yet retested by the reporter. Tracked in Hadron issue #232.",
       "links": [
         {
           "type": "issue",

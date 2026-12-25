@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schema/game.schema.json",
+  "appId": 427520,
+  "name": "Factorio",
+  "graphicsApis": [
+    "D3D11",
+    "OpenGL"
+  ],
+  "arch": "64-bit",
+  "engine": "custom",
+  "hasMacVersion": true,
+  "reports": [
+    {
+      "id": "2026-12-23-maintainer-042",
+      "rating": "well",
+      "date": "2026-12-23",
+      "hadronVersion": "0.4.2",
+      "reporter": "maintainer",
+      "system": {
+        "model": "Mac mini (2024)",
+        "chip": "M4",
+        "ramGB": 16,
+        "macos": "27.2.1"
+      },
+      "graphicsApi": "D3D11",
+      "performance": "60 fps (its fixed rate) in the menus and in a new Freeplay game.",
+      "notes": "Launched through Steam on the 0.4.2 release candidate, with the Windows version forced in Steam's Compatibility settings. Mouse wheel and trackpad both scroll the changelog and zoom the map; moving, the inventory and the menus work, with sound. Peak memory 4.3 GB. Only a few minutes of a new game were tried."
+    }
+  ]
+}
