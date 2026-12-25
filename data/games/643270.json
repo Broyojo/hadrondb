@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schema/game.schema.json",
+  "appId": 643270,
+  "name": "OLDTV",
+  "graphicsApis": [
+    "unknown"
+  ],
+  "arch": "unknown",
+  "hasMacVersion": true,
+  "reports": [
+    {
+      "id": "issue-33",
+      "rating": "unplayable",
+      "date": "2026-12-24",
+      "hadronVersion": "0.4.1",
+      "reporter": "Vellixd",
+      "system": {
+        "model": "MacBook Pro 16-inch (Late 2021)",
+        "chip": "M1 Pro",
+        "ramGB": 16,
+        "macos": "27.3.1"
+      },
+      "retinaMode": "on",
+      "issues": [
+        "gets to the menu, you choose the language and press sure, and then it turns into loading screen simulator and never loads"
+      ],
+      "notes": "opened it, waited through caching and translation, selected my language and pressed sure, waited on a loading screen for idk how long but it was uncomfortably long.... then i exited through cmd+q because i realized that it's a lost cause. Run on Hadron 0.4.1 with the Steam setup fix from the 0.4.2 release candidate branch copied in by hand, as the reporter said on Hadron's Discord on 23 December; the form said 0.4.2, which was not out yet.",
+      "links": [
+        {
+          "type": "issue",
+          "url": "https://github.com/Broyojo/hadrondb/issues/33",
+          "title": "Report #33"
+        }
+      ]
+    }
+  ]
+}

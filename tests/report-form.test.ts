@@ -122,6 +122,16 @@ describe("parseIssue", () => {
     expect(r.target.graphicsApi).toBeUndefined();
   });
 
+  it("reads an unanswered dropdown, which GitHub writes as None, as no answer", () => {
+    const r = parseIssue(issue({ ...GOOD_ANSWERS, "graphics-api": "None", arch: "None", retina: "None" }));
+    expect(r.ok).toBe(true);
+    if (!r.ok) return;
+    expect(r.target.graphicsApi).toBeUndefined();
+    expect(r.target.arch).toBe("unknown");
+    expect(r.report.graphicsApi).toBeUndefined();
+    expect(r.report.retinaMode).toBeUndefined();
+  });
+
   it("takes the app ID out of a store address", () => {
     const r = parseIssue(issue({ ...GOOD_ANSWERS, "app-id": "https://store.steampowered.com/app/620/Portal_2/" }));
     expect(r.ok && r.target.appId).toBe(620);
