@@ -1,0 +1,36 @@
+{
+  "$schema": "../../schema/game.schema.json",
+  "appId": 3527290,
+  "name": "PEAK",
+  "graphicsApis": [
+    "D3D12"
+  ],
+  "arch": "64-bit",
+  "reports": [
+    {
+      "id": "issue-32",
+      "rating": "well",
+      "date": "2026-12-24",
+      "hadronVersion": "0.4.2",
+      "reporter": "Vellixd",
+      "system": {
+        "model": "MacBook Pro 16-inch (Late 2021)",
+        "chip": "M1 Pro",
+        "ramGB": 16,
+        "macos": "27.3.1"
+      },
+      "graphicsApi": "D3D12",
+      "retinaMode": "on",
+      "gameSettings": "1920x1200, all maxed out, fullscreen",
+      "performance": "45-60, sometimes gone to 70-80. totally playable if you ask me",
+      "notes": "the game is beatable and so i did exactly that. runs much better than it did through crossover or windows vm, played for about 2 hours with no compatibility issues",
+      "links": [
+        {
+          "type": "issue",
+          "url": "https://github.com/Broyojo/hadrondb/issues/32",
+          "title": "Report #32"
+        }
+      ]
+    }
+  ]
+}
