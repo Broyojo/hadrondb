@@ -11,7 +11,7 @@
       "id": "issue-28",
       "rating": "perfect",
       "date": "2026-12-24",
-      "hadronVersion": "0.4.2",
+      "hadronVersion": "0.4.1",
       "reporter": "Vellixd",
       "system": {
         "model": "MacBook Pro 16-inch (Late 2021)",
@@ -22,7 +22,7 @@
       "retinaMode": "on",
       "gameSettings": "resolution assuming native (3456x2234)",
       "performance": "120 fps stable",
-      "notes": "the game works just as good as on any other system (i'd say that's a bad thing for what the game is...). completed it twice for both endings, works great",
+      "notes": "the game works just as good as on any other system (i'd say that's a bad thing for what the game is...). completed it twice for both endings, works great Run on Hadron 0.4.1 with the Steam setup fix from the 0.4.2 release candidate branch copied in by hand, as the reporter said on Hadron's Discord on 23 December; the form said 0.4.2, which was not out yet.",
       "links": [
         {
           "type": "issue",
