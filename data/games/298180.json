@@ -11,7 +11,7 @@
       "id": "issue-27",
       "rating": "perfect",
       "date": "2026-12-24",
-      "hadronVersion": "0.4.2",
+      "hadronVersion": "0.4.1",
       "reporter": "Vellixd",
       "system": {
         "model": "MacBook Pro 16-inch (Late 2021)",
@@ -23,7 +23,7 @@
       "retinaMode": "on",
       "gameSettings": "1280x720 (non-scaled), fullscreen",
       "performance": "30-45 fps, sometimes goes to 60, no dips (capped at 60)",
-      "notes": "the game is fully playable and completable. though i wouldn't say it's a hard game (literally has a manual for it), the only difficulties i found was with performance (blaming my RAM size), the game itself runs perfectly",
+      "notes": "the game is fully playable and completable. though i wouldn't say it's a hard game (literally has a manual for it), the only difficulties i found was with performance (blaming my RAM size), the game itself runs perfectly Run on Hadron 0.4.1 with the Steam setup fix from the 0.4.2 release candidate branch copied in by hand, as the reporter said on Hadron's Discord on 23 December; the form said 0.4.2, which was not out yet.",
       "links": [
         {
           "type": "issue",
