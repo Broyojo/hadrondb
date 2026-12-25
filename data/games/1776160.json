@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schema/game.schema.json",
+  "appId": 1776160,
+  "name": "You Will (Not) Remain",
+  "graphicsApis": [
+    "unknown"
+  ],
+  "arch": "unknown",
+  "reports": [
+    {
+      "id": "issue-30",
+      "rating": "perfect",
+      "date": "2026-12-24",
+      "hadronVersion": "0.4.1",
+      "reporter": "Vellixd",
+      "system": {
+        "model": "MacBook Pro 16-inch (Late 2021)",
+        "chip": "M1 Pro",
+        "ramGB": 16,
+        "macos": "27.3.1"
+      },
+      "retinaMode": "on",
+      "gameSettings": "there are settings in this game?",
+      "performance": "120, very stable and smooth",
+      "notes": "the game runs perfectly fine, except that when opening it launches into a small window (assumed low resolution thing). got all achievements with no problems in 45 min and was happy about it. Run on Hadron 0.4.1 with the Steam setup fix from the 0.4.2 release candidate branch copied in by hand, as the reporter said on Hadron's Discord on 23 December; the form said 0.4.2, which was not out yet. The form said M1; the MacBook Pro 16-inch (2021) has an M1 Pro or M1 Max, and the reporter's other reports say M1 Pro.",
+      "links": [
+        {
+          "type": "issue",
+          "url": "https://github.com/Broyojo/hadrondb/issues/30",
+          "title": "Report #30"
+        }
+      ]
+    }
+  ]
+}
