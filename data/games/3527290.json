@@ -24,7 +24,7 @@
       "retinaMode": "on",
       "gameSettings": "1920x1200, all maxed out, fullscreen",
       "performance": "45-60, sometimes gone to 70-80. totally playable if you ask me",
-      "notes": "the game is beatable and so i did exactly that. runs much better than it did through crossover or windows vm, played for about 2 hours with no compatibility issues Run on Hadron 0.4.1 with the Steam setup fix from the 0.4.2 release candidate branch copied in by hand, as the reporter said on Hadron's Discord on 23 December; the form said 0.4.2, which was not out yet.",
+      "notes": "the game is beatable and so i did exactly that. runs much better than it did through crossover or windows vm, played for about 2 hours with no compatibility issues. Run on Hadron 0.4.1 with the Steam setup fix from the 0.4.2 release candidate branch copied in by hand, as the reporter said on Hadron's Discord on 23 December; the form said 0.4.2, which was not out yet.",
       "links": [
         {
           "type": "issue",
