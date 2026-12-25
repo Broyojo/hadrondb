@@ -29,7 +29,7 @@
         "The renderer's LuaJIT 1.1.4 reuses code addresses, and FEX runs the stale translation, so 9 of 160 shader scripts are dropped and others are compiled in their place."
       ],
       "notes": "Same result with mtld3d and with other Direct3D 9 drivers. FEX_SMCCHECKS=full FEX_DISKCACHE=0 restores all 160 shaders and fixes the picture, at a sixth of the frame rate.",
-      "followUp": "Tracked in Hadron issue #278.",
+      "followUp": "Fixed in 0.4.2: Hadron's Wine now runs with 4K pages, so FEX sees the code being rewritten (Hadron findings #129, issue #278). Not yet retested by the reporter.",
       "links": [
         {
           "type": "issue",

@@ -21,7 +21,7 @@
       },
       "launchOptions": "Started from Battle.net",
       "notes": "Version 1.0.2.2818R. The game exits within seconds every time: ClientSdk.dll fails to initialize with an execute fault in its own code. It maps a copy of itself from a data section and runs from it, and FEX is not told that the new view is executable. A local Wine change made the game start, but it isn't in a release.",
-      "followUp": "Tracked in Hadron issue #232.",
+      "followUp": "0.4.2 fixes the execute fault in ClientSdk.dll: FEX is told about the executable view (Hadron findings #134). Not yet retested by the reporter. Tracked in Hadron issue #232.",
       "links": [
         {
           "type": "issue",
