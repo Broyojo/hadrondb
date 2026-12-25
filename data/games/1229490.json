@@ -27,7 +27,7 @@
       "issues": [
         "no /2 resolution for display (for 16\" MBP M1-M5 series except for PROLED it's 3456x2234, divided by 2 it's 1728x1117 which is not available. on PROLED it's 3472x2266, /2 is 1736x1133, assuming also unavailable (needs testing))"
       ],
-      "notes": "i opened the game as usual on windows, waited through the usual caching 3-5 sec, played through the full game without any issues except for slight frame drops, p-ranked it all on brutal btw:3. works perfectly, except for unavailability of /2 resolution Run on Hadron 0.4.1 with the Steam setup fix from the 0.4.2 release candidate branch copied in by hand, as the reporter said on Hadron's Discord on 23 December; the form said 0.4.2, which was not out yet.",
+      "notes": "i opened the game as usual on windows, waited through the usual caching 3-5 sec, played through the full game without any issues except for slight frame drops, p-ranked it all on brutal btw:3. works perfectly, except for unavailability of /2 resolution. Run on Hadron 0.4.1 with the Steam setup fix from the 0.4.2 release candidate branch copied in by hand, as the reporter said on Hadron's Discord on 23 December; the form said 0.4.2, which was not out yet.",
       "links": [
         {
           "type": "issue",
