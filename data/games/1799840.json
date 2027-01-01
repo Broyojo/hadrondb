@@ -1,0 +1,36 @@
+{
+  "$schema": "../../schema/game.schema.json",
+  "appId": 1799840,
+  "name": "Queen's Domain",
+  "graphicsApis": [
+    "D3D11"
+  ],
+  "arch": "64-bit",
+  "reports": [
+    {
+      "id": "issue-46",
+      "rating": "perfect",
+      "date": "2026-12-30",
+      "hadronVersion": "0.4.2",
+      "reporter": "Losoru",
+      "system": {
+        "model": "MacStudio M5 Max",
+        "chip": "M5 Max",
+        "ramGB": 32,
+        "macos": "27.3.1"
+      },
+      "graphicsApi": "D3D11",
+      "retinaMode": "on",
+      "gameSettings": "2560x1440 fullscreen",
+      "performance": "60 or higher",
+      "notes": "Launched and ran fine after initial shader compilation",
+      "links": [
+        {
+          "type": "issue",
+          "url": "https://github.com/Broyojo/hadrondb/issues/46",
+          "title": "Report #46"
+        }
+      ]
+    }
+  ]
+}
